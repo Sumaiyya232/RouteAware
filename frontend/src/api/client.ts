@@ -24,7 +24,14 @@ export function getApiBaseUrl(): string {
     }
     return base;
   }
-  return 'http://localhost:8000';
+  // No setting: in the built site (Vercel) the API lives on the same domain under /api;
+  // during local `npm run dev` it runs separately on port 8000.
+  return import.meta.env.PROD ? '' : 'http://localhost:8000';
+}
+
+function describeApiLocation(): string {
+  const base = getApiBaseUrl();
+  return base || (typeof window !== 'undefined' ? window.location.origin : 'this site');
 }
 
 export function buildQueryString(
@@ -61,7 +68,7 @@ export async function apiGet<T>(
     }
     throw new ApiClientError(
       'BACKEND_UNREACHABLE',
-      `Could not reach the RouteAware API at ${getApiBaseUrl()}. Start the backend server or check VITE_API_BASE_URL.`,
+      `Could not reach the RouteAware API at ${describeApiLocation()}. Start the backend server or check VITE_API_BASE_URL.`,
       0,
       true,
     );

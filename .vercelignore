@@ -1,0 +1,11 @@
+# Not needed online (keeps uploads small). staging/cleaned is kept: the API reads route lines from it.
+raw/
+etl/
+docs/
+sql/
+powerbi/
+**/__pycache__/
+**/node_modules/
+frontend/dist/
+.env
+**/.env

@@ -1,0 +1,6 @@
+# Python packages for the Vercel API function (api/index.py).
+# Local development uses backend/requirements.txt instead.
+fastapi>=0.115.0
+mysql-connector-python>=9.0.0
+python-dotenv>=1.0.1
+certifi>=2024.8.30

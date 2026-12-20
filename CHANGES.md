@@ -26,11 +26,12 @@
 - It pops up once on your first visit. "Hide Mochi" tucks it away as a small paw button (remembered in your browser), and clicking the paw brings it back. Escape closes the bubble.
 - The animations switch off for anyone whose device asks for reduced motion. The code is in `frontend/src/components/guide/CatGuide.tsx`, and the tips are easy to edit at the top of that file.
 
-## Ready for Render
-- `render.yaml` sets up a free FastAPI web service (`routeaware-api`) and a free static site (`routeaware`) in one click. The DB host, user, password and database name are asked for in Render's dashboard and never stored in files.
-- The API accepts a regex of allowed sites (`FRONTEND_ORIGIN_REGEX`), so it keeps working if Render adds a suffix to the site URL. `VITE_API_BASE_URL` also accepts a bare host.
-- `.gitignore` now also skips `node_modules`, `dist` and virtualenvs. `backend/.env` is left out of the zip on purpose.
-- See `DEPLOY_RENDER.md`.
+## Ready for Vercel (free, no card)
+- `vercel.json` + `api/index.py` deploy the website and the FastAPI backend as one Vercel project. The API runs as a Python function at `/api/...` on the same address, so no API URL or CORS setup is needed.
+- The built site now calls `/api` on its own address by default. Local `npm run dev` still uses `http://localhost:8000`.
+- Root `requirements.txt` (API-only packages) and `.python-version` (3.12) are for Vercel. `.vercelignore` keeps raw data and ETL files out of the upload.
+- `.gitignore` also skips `node_modules`, `dist` and virtualenvs. `backend/.env` is never included.
+- See `DEPLOY_VERCEL.md`. The earlier Render files (`render.yaml`, `DEPLOY_RENDER.md`) are no longer needed.
 
 ## Bug fixes
 - Route search sent an API request on every keystroke and flashed loading skeletons. It now waits until you pause typing and keeps the current list on screen while it loads.
@@ -44,4 +45,4 @@
 `components/charts/HeatmapCard.tsx`, `components/ui/KpiCard.tsx`, `components/layout/Sidebar.tsx`,
 `hooks/useRoutes.ts`, `components/guide/CatGuide.tsx` (new), `App.tsx`, `utils/constants.ts`, `styles/globals.css`, `styles/tokens.css`,
 `frontend/.env.example`, `frontend/.env` (Power BI settings removed), `vite.config.ts` (lists files in public/powerbi), `package.json` (+@types/node, dev only), `backend/app/main.py`,
-`backend/.env.example`, `render.yaml` (new), `DEPLOY_RENDER.md` (new), `.gitignore`, `frontend/src/api/client.ts`, `README.md`. `frontend/dist` was rebuilt.
+`backend/.env.example`, `vercel.json`, `api/index.py`, `requirements.txt`, `.python-version`, `.vercelignore`, `DEPLOY_VERCEL.md` (all new), `.gitignore`, `frontend/src/api/client.ts`, `README.md`. `frontend/dist` was rebuilt.

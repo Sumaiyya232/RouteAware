@@ -27,9 +27,9 @@ routeaware/
 
 ---
 
-## Put it online (Render, free)
+## Put it online (Vercel, free, no card)
 
-See **[DEPLOY_RENDER.md](DEPLOY_RENDER.md)** for step-by-step instructions. `render.yaml` sets up the API and the website, and your TiDB password is entered only in Render's dashboard.
+See **[DEPLOY_VERCEL.md](DEPLOY_VERCEL.md)**. The website and the FastAPI backend deploy together as one Vercel project: `vercel.json` builds the site and `api/index.py` runs the API at `/api/...` on the same address. Your TiDB details go only in Vercel's Environment Variables.
 
 ---
 
