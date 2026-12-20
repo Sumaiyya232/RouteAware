@@ -1,11 +1,12 @@
-# Not needed online (keeps uploads small). staging/cleaned is kept: the API reads route lines from it.
-raw/
-etl/
-docs/
-sql/
-powerbi/
-**/__pycache__/
-**/node_modules/
-frontend/dist/
+# Not needed online (keeps uploads small). Paths start with "/" so they only match
+# folders at the top of the project (frontend/src/components/powerbi must stay!).
+# /staging/cleaned is kept: the API reads route lines from it.
+/raw/
+/etl/
+/docs/
+/sql/
+/powerbi/
+/frontend/node_modules/
+/frontend/dist/
+__pycache__/
 .env
-**/.env
