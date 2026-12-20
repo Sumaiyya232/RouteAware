@@ -1,0 +1,55 @@
+{
+  "bbox": [
+    74.61804,
+    36.306919,
+    74.664375,
+    36.326828
+  ],
+  "metadata": {
+    "query": {
+      "coordinates": [
+        [
+          74.6195,
+          36.3082
+        ],
+        [
+          74.6643,
+          36.3264
+        ]
+      ],
+      "format": "json",
+      "geometry": true,
+      "profile": "driving-car",
+      "profileName": "driving-car"
+    },
+    "attribution": "openrouteservice.org | OpenStreetMap contributors",
+    "engine": {
+      "build_date": "2026-12-09T13:37:50Z",
+      "graph_date": "2026-12-08T22:44:56Z",
+      "osm_date": "2026-12-06T00:00:00Z",
+      "version": "10.2.0"
+    },
+    "service": "routing",
+    "system_message": "Please note that the URL api.openrouteservice.org has been deprecated. All information available at ask.openrouteservice.org",
+    "timestamp": 1797073067350
+  },
+  "routes": [
+    {
+      "bbox": [
+        74.61804,
+        36.306919,
+        74.664375,
+        36.326828
+      ],
+      "geometry": "arr|Eq_mfM^hA^nB@GZBvAAj@Md@?t@EzAB[aFe@{B[_BkC{Eo@aAs@iAsEiIs@_AmBkB_CoCaBuB{AiB_AeBsA}C{AyAaAw@c@b@SDe@TMLK@e@?IBSa@WQQKk@e@QIUJMO[KS_AEAKi@uAwDm@}@Uo@E]@mACc@IUKKWi@DO`@]?c@WcC@YC_AEY]u@YUq@[[?i@Wi@WEKBOFGd@OzCUnA[l@YLSBWQ_@wAaAESEGs@e@MU@MDCTCb@Iv@DJGDCJQNi@B]?oBDe@He@PoABwAGo@Y{@g@uBc@qAECImAOm@Ew@Ky@?_@AQAyAHy@h@wB@g@Ww@Qu@Ky@Ss@MY_@a@iAo@_@]KQy@wB]c@YMmAKk@My@i@QGOM{@Wu@KQGe@BOCGK@q@AWQcAM[OS_@]m@c@_@CGEo@}@IYo@qAGSCM@WJs@?[K}AQi@OWK_@_@y@WWq@WQCk@]sDJAEAS?CHIrAmBb@w@BIBKA]ESO]QUGO?OLSp@y@DQBUCMGOYYqAo@_@Y}@}@MOKWE{A?}AMYEc@?q@Eo@AeAS_DQmA@s@GkBDURg@Xa@zAmAl@k@JOBSBUEWMU_@e@OGsAK[I]Su@i@}@m@OM[m@SWm@_@kCmC_@[Q_@WKQOOGIKQk@D_@R_AZqBBQJQJR",
+      "summary": {
+        "distance": 6275.2,
+        "duration": 391.7
+      },
+      "way_points": [
+        0,
+        232
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+route_id,origin_id,destination_id,route_name
+R01,RA01,RA02,Gilgit to Jaglot
+R02,RA01,RA03,Gilgit to Aliabad
+R03,RA03,RA04,Aliabad to Karimabad
+R04,RA04,RA05,Karimabad to Attabad Lake
+R05,RA05,RA06,Attabad Lake to Passu
+R06,RA06,RA07,Passu to Khunjerab Pass

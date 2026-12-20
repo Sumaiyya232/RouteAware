@@ -1,0 +1,64 @@
+/* RouteAware Travel-Journal Design System Tokens
+ * Rich, warm pastel travel-journal palette with WCAG AA contrast.
+ */
+
+:root {
+  /* Core Surfaces */
+  --cream: #FFF9F1;
+  --ivory: #FAF1E2;
+  --card: #FFFFFF;
+
+  /* Pastel Accents (richer, warmer saturation while keeping calm journal feel) */
+  --sage-100: #DCE8D8;
+  --sage: #9AB595;
+  --sage-600: #5B7F62;
+
+  --blush-100: #FBE2DF;
+  --blush: #F2B8B8;
+  --blush-600: #CE7682;
+
+  --sky-100: #DCECF7;
+  --sky: #A7CBE3;
+  --sky-600: #568CB5;
+
+  --lavender-100: #EAE1F5;
+  --lavender: #C3B1DC;
+  --lavender-600: #8770B5;
+
+  /* Ink & Borders */
+  --forest: #243D2F;
+  --forest-muted: #52665B;
+  --line: #E3D6C4;
+  --danger-soft: #E39292;
+  --danger-soft-100: #F9DFDF;
+
+  /* Chart Series Palette (fixed semantic meanings on every page) */
+  --chart-sage: #699477;       /* Series 1 / Wind */
+  --chart-blush: #DC8391;      /* Series 2 / Temperature */
+  --chart-sky: #659EC7;        /* Series 3 / Precipitation */
+  --chart-lavender: #9780C2;   /* Series 4 / Snowfall */
+  --chart-honey: #D2A962;      /* Series 5 (only when unavoidable) */
+  --chart-teal: #5FA8A0;       /* Map only: 6th corridor colour */
+
+  /* Overlays & Shadows */
+  --shadow-soft: 0 8px 24px rgba(36, 61, 47, 0.08);
+  --shadow-hover: 0 14px 34px rgba(36, 61, 47, 0.14);
+  --shadow-glow-sage: 0 8px 22px rgba(91, 127, 98, 0.30);
+  --cream-overlay: rgba(255, 249, 241, 0.78);
+  --cream-overlay-strong: rgba(255, 249, 241, 0.92);
+  --washi-tint: rgba(242, 184, 184, 0.60);
+  --washi-sage: rgba(154, 181, 149, 0.55);
+  --paper-dot: rgba(36, 61, 47, 0.035);
+
+  /* Typography */
+  --font-heading: 'Fraunces', Georgia, serif;
+  --font-body: 'Nunito', system-ui, -apple-system, sans-serif;
+  --font-accent: 'Caveat', cursive;
+
+  /* Shape & Layout */
+  --radius-card: 20px;
+  --radius-media: 20px;
+  --radius-pill: 999px;
+  --max-width: 1280px;
+  --sidebar-width: 248px;
+}

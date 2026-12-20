@@ -1,0 +1,411 @@
+@import "tailwindcss";
+@import "./tokens.css";
+
+@theme inline {
+  --color-cream: var(--cream);
+  --color-ivory: var(--ivory);
+  --color-card: var(--card);
+
+  --color-sage-100: var(--sage-100);
+  --color-sage: var(--sage);
+  --color-sage-600: var(--sage-600);
+
+  --color-blush-100: var(--blush-100);
+  --color-blush: var(--blush);
+  --color-blush-600: var(--blush-600);
+
+  --color-sky-100: var(--sky-100);
+  --color-sky: var(--sky);
+  --color-sky-600: var(--sky-600);
+
+  --color-lavender-100: var(--lavender-100);
+  --color-lavender: var(--lavender);
+  --color-lavender-600: var(--lavender-600);
+
+  --color-forest: var(--forest);
+  --color-forest-muted: var(--forest-muted);
+  --color-line: var(--line);
+  --color-danger-soft: var(--danger-soft);
+  --color-danger-soft-100: var(--danger-soft-100);
+
+  --font-heading: var(--font-heading);
+  --font-body: var(--font-body);
+  --font-accent: var(--font-accent);
+
+  --radius-card: var(--radius-card);
+  --shadow-soft: var(--shadow-soft);
+  --shadow-hover: var(--shadow-hover);
+}
+
+@layer base {
+  html {
+    background-color: var(--cream);
+    color: var(--forest);
+    font-family: var(--font-body);
+    font-size: 16px;
+    -webkit-font-smoothing: antialiased;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--cream);
+    background-image: radial-gradient(var(--paper-dot) 0.75px, transparent 0.75px);
+    background-size: 18px 18px;
+    color: var(--forest);
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-heading);
+    color: var(--forest);
+    letter-spacing: -0.015em;
+  }
+
+  button, a, select, input {
+    font-family: var(--font-body);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--sage-600);
+    outline-offset: 2px;
+  }
+}
+
+.font-heading {
+  font-family: var(--font-heading);
+}
+
+.font-accent {
+  font-family: var(--font-accent);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.journal-card {
+  background-color: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-soft);
+  transition: transform 180ms ease-out, box-shadow 180ms ease-out, border-color 180ms ease-out;
+}
+
+.journal-card-hover:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-hover);
+  border-color: var(--sage);
+}
+
+.btn-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: var(--radius-pill);
+  font-weight: 700;
+  font-size: 0.9375rem;
+  padding: 0.65rem 1.35rem;
+  transition: transform 160ms ease-out, box-shadow 160ms ease-out, background-color 160ms ease-out, border-color 160ms ease-out;
+  cursor: pointer;
+}
+
+.btn-pill:active {
+  transform: translateY(0) scale(0.98);
+}
+
+.btn-sage {
+  background-color: var(--sage);
+  color: var(--forest);
+  border: 1px solid var(--sage-600);
+}
+
+.btn-sage:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-glow-sage);
+  background-color: var(--sage-100);
+}
+
+.btn-cream {
+  background-color: var(--card);
+  color: var(--forest);
+  border: 1px solid var(--line);
+}
+
+.btn-cream:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-soft);
+  background-color: var(--ivory);
+  border-color: var(--sage);
+}
+
+.washi-tape {
+  position: absolute;
+  width: 68px;
+  height: 18px;
+  border-radius: 3px;
+  background-color: var(--washi-tint);
+  border: 1px solid var(--line);
+  pointer-events: none;
+  z-index: 2;
+}
+
+.washi-tape-sage {
+  background-color: var(--washi-sage);
+}
+
+.stamp-frame {
+  padding: 8px;
+  background: var(--card);
+  border: 2px dashed var(--line);
+  border-radius: 16px;
+}
+
+/* Calm static image rendering — zero shimmer/flicker */
+.skeleton-shimmer {
+  background-color: var(--ivory);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+
+.journal-card-static-hover {
+  transition: box-shadow 180ms ease-out, border-color 180ms ease-out;
+}
+
+.journal-card-static-hover:hover {
+  box-shadow: var(--shadow-hover);
+  border-color: var(--sage);
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: fadeUp 360ms ease-out both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-fade-up,
+  .skeleton-shimmer {
+    animation: none !important;
+  }
+  .journal-card,
+  .journal-card-hover:hover,
+  .btn-pill,
+  .btn-sage:hover,
+  .btn-cream:hover {
+    transition: none !important;
+    transform: none !important;
+  }
+}
+
+/* Soft styling for Leaflet popups & attribution */
+.leaflet-container {
+  font-family: var(--font-body);
+  background-color: var(--ivory);
+  border-radius: 16px;
+  z-index: 1;
+}
+
+.leaflet-popup-content-wrapper {
+  background: var(--card);
+  color: var(--forest);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  box-shadow: var(--shadow-soft);
+}
+
+.leaflet-popup-tip {
+  background: var(--card);
+}
+
+/* ---------- Map polish (keyless OpenStreetMap tiles, pastel-tinted) ---------- */
+.ra-tiles-pastel {
+  filter: saturate(0.55) sepia(0.12) hue-rotate(-8deg) brightness(1.06) contrast(0.92);
+}
+
+.ra-tiles-pastel-soft {
+  filter: saturate(0.75) sepia(0.08) brightness(1.03);
+}
+
+.ra-map-btn {
+  width: 34px;
+  height: 34px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  color: var(--forest);
+  box-shadow: var(--shadow-soft);
+  cursor: pointer;
+  transition: transform 160ms ease-out, border-color 160ms ease-out, background-color 160ms ease-out;
+}
+
+.ra-map-btn:hover {
+  transform: translateY(-1px);
+  border-color: var(--sage);
+  background: var(--sage-100);
+}
+
+.ra-route-line {
+  cursor: pointer;
+  transition: stroke-width 160ms ease-out, stroke-opacity 160ms ease-out;
+}
+
+.ra-map-pin {
+  transition: fill 160ms ease-out;
+}
+
+.leaflet-tooltip.ra-map-tooltip {
+  background: var(--card);
+  color: var(--forest);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  box-shadow: var(--shadow-soft);
+  font-family: var(--font-body);
+  font-size: 12px;
+  padding: 4px 10px;
+}
+
+.leaflet-tooltip-top.ra-map-tooltip::before {
+  border-top-color: var(--line);
+}
+
+.leaflet-control-zoom a {
+  color: var(--forest) !important;
+  background: var(--card) !important;
+  border-color: var(--line) !important;
+}
+
+.leaflet-control-zoom {
+  border: 1px solid var(--line) !important;
+  border-radius: 14px !important;
+  overflow: hidden;
+  box-shadow: var(--shadow-soft) !important;
+}
+
+.leaflet-control-scale-line {
+  background: var(--cream-overlay-strong);
+  border-color: var(--forest-muted);
+  color: var(--forest);
+}
+
+.ra-map-shell:fullscreen {
+  border-radius: 0;
+}
+
+/* Brief highlight when a route card is selected from the map */
+@keyframes softPulse {
+  0% { box-shadow: 0 0 0 0 rgba(91, 127, 98, 0.45); }
+  100% { box-shadow: 0 0 0 14px rgba(91, 127, 98, 0); }
+}
+
+.ra-card-flash {
+  animation: softPulse 900ms ease-out 2;
+  border-color: var(--sage-600) !important;
+}
+
+.ra-card-linked {
+  border-color: var(--sage) !important;
+  box-shadow: var(--shadow-hover) !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ra-card-flash { animation: none; }
+  .ra-route-line, .ra-map-pin, .ra-map-btn { transition: none; }
+}
+
+/* ---------- Mochi the guide cat ---------- */
+.ra-cat-tail {
+  transform-origin: 86px 88px;
+  animation: raTail 2.4s ease-in-out infinite;
+}
+@keyframes raTail {
+  0%, 100% { transform: rotate(0deg); }
+  50% { transform: rotate(-14deg); }
+}
+
+.ra-cat-breathe {
+  transform-origin: 58px 104px;
+  animation: raBreathe 3.2s ease-in-out infinite;
+}
+@keyframes raBreathe {
+  0%, 100% { transform: scale(1, 1); }
+  50% { transform: scale(1.025, 0.97); }
+}
+
+.ra-cat-head {
+  transform-origin: 58px 66px;
+  animation: raHead 6s ease-in-out infinite;
+}
+@keyframes raHead {
+  0%, 70%, 100% { transform: rotate(0deg); }
+  78% { transform: rotate(-6deg); }
+  88% { transform: rotate(4deg); }
+}
+
+.ra-cat-walk {
+  animation: raBob 0.42s ease-in-out infinite;
+}
+@keyframes raBob {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-2.5px); }
+}
+.ra-cat-paw-a { animation: raPaw 0.42s ease-in-out infinite; }
+.ra-cat-paw-b { animation: raPaw 0.42s ease-in-out infinite reverse; }
+@keyframes raPaw {
+  0%, 100% { transform: translateX(-3px); }
+  50% { transform: translateX(3px); }
+}
+
+.ra-cat {
+  transition: transform 220ms ease-out, filter 220ms ease-out;
+  filter: drop-shadow(0 6px 10px rgba(36, 61, 47, 0.12));
+}
+.ra-cat-idle:hover {
+  filter: drop-shadow(0 10px 16px rgba(36, 61, 47, 0.18));
+}
+.ra-cat-idle:hover svg {
+  animation: raHop 0.5s ease-out;
+}
+@keyframes raHop {
+  0%, 100% { transform: translateY(0); }
+  40% { transform: translateY(-8px); }
+}
+
+.ra-cat-hint {
+  animation: raHint 3s ease-in-out infinite;
+}
+@keyframes raHint {
+  0%, 100% { transform: translateY(0); opacity: 0.95; }
+  50% { transform: translateY(-3px); opacity: 1; }
+}
+
+.ra-cat-bubble {
+  animation: raPop 220ms ease-out both;
+  transform-origin: bottom right;
+}
+@keyframes raPop {
+  from { opacity: 0; transform: translateY(8px) scale(0.94); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ra-cat-tail, .ra-cat-breathe, .ra-cat-head, .ra-cat-walk,
+  .ra-cat-paw-a, .ra-cat-paw-b, .ra-cat-hint, .ra-cat-bubble,
+  .ra-cat-idle:hover svg {
+    animation: none !important;
+  }
+}

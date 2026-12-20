@@ -1,0 +1,5 @@
+route_id,route_name,origin_id,destination_id
+R1,Gilgit to Karimabad,L1,L2
+R2,Karimabad to Sost,L2,L6
+R3,Sost to Khunjerab Pass,L6,L7
+R4,Gilgit to Chilas,L1,L8

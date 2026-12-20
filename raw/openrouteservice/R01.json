@@ -1,0 +1,59 @@
+{
+  "bbox": [
+    74.308011,
+    35.676016,
+    74.635312,
+    35.922653
+  ],
+  "metadata": {
+    "query": {
+      "coordinates": [
+        [
+          74.308,
+          35.9202
+        ],
+        [
+          74.6167,
+          35.7
+        ]
+      ],
+      "format": "json",
+      "geometry": true,
+      "profile": "driving-car",
+      "profileName": "driving-car",
+      "radiuses": [
+        350.0,
+        1000.0
+      ]
+    },
+    "attribution": "openrouteservice.org | OpenStreetMap contributors",
+    "engine": {
+      "build_date": "2026-12-09T13:37:50Z",
+      "graph_date": "2026-12-08T22:44:56Z",
+      "osm_date": "2026-12-06T00:00:00Z",
+      "version": "10.2.0"
+    },
+    "service": "routing",
+    "system_message": "Please note that the URL api.openrouteservice.org has been deprecated. All information available at ask.openrouteservice.org",
+    "timestamp": 1797074148039
+  },
+  "routes": [
+    {
+      "bbox": [
+        74.308011,
+        35.676016,
+        74.635312,
+        35.922653
+      ],
+      "geometry": "itfzEahpdM@AsDiC}C_CIOOc@Oe@Mu@C_@B}@_BObA_Jb@gDh@uAr@wBd@uA|@uBb@iAtAkDhEoJdA{BjByD\\y@pBsFzBeGbAsB`@q@X_A?EDIDAH@r@IlC}@HGJ_@?MMi@Aa@AaAD_@DUFSb@u@bDkG|@cBZkABIJENMNQl@mAxEuIxBsE|AkDtAsDHSd@uAPy@XqBh@uDRwADs@A[U{CU_DKy@CUe@eBKYgAoCk@sAc@eBm@{Dc@yCMw@QgCQ{CCq@GyA?cAHkC@aANsBP_BNy@Lu@nBwG`@wAHSV{@J]zA}E|AqFDSv@{DdAuFVoAf@yBHc@dA{EFU~@eDd@iAnA{CvAoCNYDIRa@Xm@Vi@d@w@v@uArA{BLS|@}AvByCT]vByEf@}@P[z@}AdB_DR]Vg@bFwC~A_AzAw@x@i@nAs@fAo@lBc@tCm@JI`Eo@xJ_Br@QxBa@`COvGEv@@b@DjB@~GKdAQh@Sd@e@Tu@Lw@FwB?kI?aACg@Kw@aAgDiAmDASeFwOMMUiAEo@KkBBWW}DSyCQ}Ag@uCKu@c@iF]eH@qGNcG~@mMz@kHj@oEZsAn@eCzG{TtAsEbF_JfN}QzD_DjDmCb\\_UrEmCv@e@`As@rByAlAiA^g@l@aAf@iAx@kClFeVpAmGVqBBcBO_Bo@gBi@y@GIoHiLo@e@eACa@H}@Ai@[g@m@Iy@Cu@HqDAaDg@}BKq@M}@KgAr@cQp@wPEaAYs@gAiAw@eAg@cBYsCIiBDu@\\aAt@k@zAg@j@aA^}Df@aETu@`DkIxBaH`D_KlAwDhAeAh@DvANxD|AfAGZaAX}AEyDB}A~@kAvHyHbDqEjDuFNo@D{AUqB{ByFIwCH_DLeBxBmA|AiADiBS}@_Bg@u@NmDTiD_AkBw@aF}MCsAz@}@n@DdANxAWVwAMcAaAeA_B{AkAaC]yBQ}Cp@wBp@wAKcBBgClAwBlA}Az@{BfAkDRwBWiDS_BPs@TkBSiBw@aGD}D_@_DBeBZ}AjAaCNcAPiCfAmDr@cDxAwEvBeER]vCwCr@aB^wAvIoJ~@aC|@cDfA_BzAuArEwBx@s@xEuJzDaFv@oAp@_C~@gH~AaHx@wEn@wJRyDIsGH_Ip@uEPqBi@cC_AiBa@aC]}IJyAjAm@nBw@n@m@n@{@h@aAhH{J|B}Bx@wBT{CnAyDdKcPpBmAjDy@tB@rAVfBObAw@f@w@nAeCxA_A|IuBh@]`CcDpFiD`@c@^iAf@kA~@qA`Bu@~Bm@rCsC|Ai@p@]\\mAt@}B~BuCpAcD`@uA~A}C^qARoBfC_I`BcDtBeC|BwAzCsDzCeCdAe@~@}@dAwA^yApE{E`DsDd@s@HkBb@}@~@}BVmBfAy@jAGz@iBdAy@`IkDz@y@Fw@A}AZyBzBwFdBsChAmCjCmCZwBVcDl@qBhAgArBWfD@fCqAxA{AhAaCzAyE|GqIlZe^xGiGfHcHxHcHlj@_XdKiDbc@cHhNqBlNeAvR^fKZtCErCQpC_AtMsGbCQ`]d@rGHlFZfDjA`A@p@Kv@_AlCoEtB}EpDoMViBBkBIcEa@_Ec@kDi@wCS{BCuDMoBPcD|BgNxBiC~BiCbAoAR_@pGqQfAoA~AoAdCs@jJcA|BuAbDkCxFoJ~CoCvB{AxGiEnDwBh@i@Zq@LgAFoEFc@Ju@RcA\\_AFMn@_A|BsBv@y@|AqEfAo@fCYnAWhDkDrB{AvCsAT}@JaCXoCjB}Cr@uBr@yErAaG`AuEkBsFmAcFAmBhAaIZy@b@W|IgEnKaH`B{@hCi@pGy@bCSbA]dAY\\Qp@Kr@XlArAZVt@Bh@Yr@KbBD^SRo@p@yAb@s@z@{@d@?v@I~AGf@?lAn@xAtAvAh@jBEfMg@pJdAfC|AlAh@fA?tF_@rB?jAFf@U^_A`@iAn@o@`C}@z@e@p@w@h@wAp@gAlA}Bh@KtARr@Xf@Fj@I\\}@^iBTqBNc@b@]l@Er@Lz@`@|@Rf@ERg@?_@Qo@Ii@AoAFqA`@q@j@OvBWxCc@dAMpAs@xDuDx@_@fAYvBWhMc@fEGzCM|Dm@~OwCnZ{FpZkFzAQpAMde@mCfY_Dd]kCvGGjFV|Bn@~H|HnBbDpBdFjDjKLlCAp@YdKa@dAs@h@aAVs@Xc@d@Qn@?n@L~@zAbC}GfSwB~GY^i@PiF|@uC~AiAb@aDRw@?}@n@uDr@gB?kB|AcBV}CpBgC|@iCvByBjCyEtCgEjD[x@{@f@}BJaA|@qCvBcFxByA~AwFrBgDrCqCnA",
+      "summary": {
+        "distance": 53152.7,
+        "duration": 2316.9
+      },
+      "way_points": [
+        0,
+        641
+      ]
+    }
+  ]
+}
